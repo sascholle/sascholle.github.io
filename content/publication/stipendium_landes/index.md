@@ -1,5 +1,5 @@
 ---
-title: 'Awarded the Landesstipendium Niedersachsen 2026'
+title: 'Awarded the Landesstipendium Niedersachsen 2026/2027'
 authors:
   - Sabine Scholle
 date: '2026-15-12'
@@ -8,9 +8,9 @@ publication_types: ['misc']
 publication: Landesstipendium Niedersachsen
 publication_short: Landesstipendium Niedersachsen
 
-abstract: "Awarded the Landesstipendium Niedersachsen for the academic year 2026 at the University of Osnabrück."
+abstract: "Awarded the Landesstipendium Niedersachsen for the academic year 2026/2027 at the University of Osnabrück."
 
-summary: ''
+summary: 'Recipient of the Landesstipendium Niedersachsen for the academic year 2026/2027.'
 
 tags:
   - Award
@@ -28,8 +28,8 @@ url_source: ''
 url_video: ''
 
 image:
-  caption: ''
-  focal_point: ''
+  caption: 'Landesstipendium Niedersachsen'
+  focal_point: 'Center'
   preview_only: true
 
 projects: []
