@@ -24,13 +24,13 @@ url_dataset: ''
 url_poster: ''
 url_project: ''
 url_slides: ''
-url_source: 'https://www.uni-osnabrueck.de/studieren/kosten-stipendien-und-foerderung/deutschlandstipendium'
+url_source: ''
 url_video: ''
 
 image:
-  caption: 'Landesstipendium Niedersachsen'
-  focal_point: 'Center'
-  preview_only: true
+  caption: ''
+  focal_point: ''
+  preview_only:
 
 projects: []
 slides: ''
