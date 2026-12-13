@@ -36,7 +36,7 @@ interests:
 # Education to show in About widget
 education:
   courses:
-    - course: natESM Summer School 2026
+    - course: natESM Summer School
       institution: Kiel, Germany 
       year: 2026
     - course: Computational Neuroscience Summer School
