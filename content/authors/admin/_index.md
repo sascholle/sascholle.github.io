@@ -36,6 +36,9 @@ interests:
 # Education to show in About widget
 education:
   courses:
+    - course: natESM Summer School 2026
+      institution: Kiel, Germany 
+      year: 2026
     - course: Computational Neuroscience Summer School
       institution: Cape Town, South Africa
       year: 2024
