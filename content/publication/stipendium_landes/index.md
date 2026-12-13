@@ -2,7 +2,7 @@
 title: 'Awarded the Landesstipendium Niedersachsen 2026/2027'
 authors:
   - Sabine Scholle
-date: '2026-12-15'
+date: '2026-15-12'
 
 publication_types: ['misc']
 publication: Landesstipendium Niedersachsen
